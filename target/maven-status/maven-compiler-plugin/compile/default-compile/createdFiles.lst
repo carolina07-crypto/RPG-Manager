@@ -1,0 +1,8 @@
+com\rpg\dao\PersonajeDAO.class
+com\rpg\modelo\Personaje.class
+com\rpg\rpgmanager\RPGManagerApp.class
+com\rpg\util\ConexionDB.class
+com\rpg\vista\VistaConsola.class
+com\rpg\controlador\PersonajeController.class
+com\rpg\modelo\Inventario.class
+com\rpg\modelo\Item.class
